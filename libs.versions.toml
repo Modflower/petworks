@@ -31,7 +31,7 @@ mixin = "0.15.0+mixin.0.8.7"
 testng = "7.5.1"
 
 # Plugins
-loom = "1.+"
+loom = "1.13.+"
 minotaur = "2.+"
 
 [libraries]
